@@ -1,92 +1,76 @@
+
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Мой первый веб-сервер — Атабек</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dextuh | Personal Website</title>
   <style>
-    :root {
-      --bg: #0f172a;
-      --card: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-    }
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; }
     body {
-      font-family: system-ui, -apple-system, sans-serif;
-      background: linear-gradient(135deg, var(--bg), #111827);
-      color: var(--text);
+      margin: 0;
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 24px;
+      padding: 32px 18px;
+      font-family: Arial, sans-serif;
+      color: #eef2ff;
+      background: linear-gradient(135deg, #101827, #172554, #312e81);
     }
-    .card {
-      max-width: 620px;
-      width: 100%;
-      background: var(--card);
-      border: 1px solid rgba(148, 163, 184, 0.2);
-      border-radius: 16px;
-      padding: 32px;
-      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    main {
+      width: min(760px, 100%);
+      padding: 48px;
+      border: 1px solid rgba(255,255,255,.16);
+      border-radius: 24px;
+      background: rgba(15,23,42,.9);
+      box-shadow: 0 24px 70px rgba(0,0,0,.35);
     }
-    h1 {
-      font-size: 2rem;
-      color: var(--accent);
-      margin-bottom: 12px;
+    h1 { font-size: 48px; }
+    h2 { color: #c4b5fd; }
+    p { color: #cbd5e1; line-height: 1.7; }
+    .tag {
+      color: #a5f3fc;
+      letter-spacing: 2px;
     }
-    .intro {
-      color: var(--muted);
-      line-height: 1.6;
-      margin-bottom: 24px;
-    }
-    h2 {
-      font-size: 1.1rem;
-      margin-bottom: 10px;
-    }
-    ul {
-      list-style: none;
+    .interests {
       display: flex;
       flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 24px;
+      gap: 12px;
     }
-    li {
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: #e0f2fe;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.92rem;
+    .interest {
+      padding: 12px;
+      border: 1px solid #6366f1;
+      border-radius: 12px;
+      background: #29265c;
     }
     .slogan {
-      border-left: 3px solid var(--accent);
-      padding-left: 14px;
-      font-style: italic;
-      color: var(--text);
+      margin-top: 30px;
+      padding: 18px;
+      border-left: 4px solid #22d3ee;
+      background: #172e49;
+      font-weight: bold;
     }
   </style>
 </head>
 <body>
-  <main class="card">
-    <h1>Привет, это мой первый веб-сервер</h1>
-    <p class="intro">
-      Меня зовут Атабек. Я учусь администрировать Linux, работать с SSH и настраивать веб-серверы на базе NGINX.
+  <main>
+    <span class="tag">MY FIRST WEB SERVER</span>
+    <h1>Hello, I'm Dextuh.</h1>
+
+    <p>
+      I'm a student interested in technology and web development.
+      This is my first personal website, created as part of my
+      practical assignment on Linux and NGINX.
     </p>
 
-    <h2>Интересы и навыки</h2>
-    <ul>
-      <li>Linux и командная строка</li>
-      <li>Веб-разработка и API</li>
-      <li>Силовые тренировки</li>
-    </ul>
+    <h2>My interests and skills</h2>
+    <div class="interests">
+      <span class="interest">Programming</span>
+      <span class="interest">Computer technology</span>
+      <span class="interest">Learning new things</span>
+    </div>
 
-    <p class="slogan">«Шаг за шагом — от локального терминала до работающего сервиса.»</p>
+    <div class="slogan">Learn. Build. Improve.</div>
   </main>
 </body>
 </html>
