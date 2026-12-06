@@ -1,0 +1,10 @@
+MY FIRST WEB SERVER — DEXTUH
+Short presentation explanation
+
+ENGLISH
+
+SSH (Secure Shell) is a network protocol that lets a user securely connect to and control another computer through a terminal. In this assignment, I use SSH to connect to my Ubuntu machine.
+
+NGINX is a web server. It receives HTTP requests from a browser and sends back website files, such as HTML, CSS, and images. I use NGINX to serve my personal webpage.
+
+The website is tested by requesting http://localhost with curl in the terminal and by opening the same address in a browser. The website's main page is stored in /var/www/html/index.html.
