@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Мой первый веб-сервер — Атабек</title>
+  <style>
+    :root {
+      --bg: #0f172a;
+      --card: #1e293b;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+    }
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background: linear-gradient(135deg, var(--bg), #111827);
+      color: var(--text);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .card {
+      max-width: 620px;
+      width: 100%;
+      background: var(--card);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 32px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+    }
+    h1 {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 12px;
+    }
+    .intro {
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin-bottom: 10px;
+    }
+    ul {
+      list-style: none;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+    li {
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #e0f2fe;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+    }
+    .slogan {
+      border-left: 3px solid var(--accent);
+      padding-left: 14px;
+      font-style: italic;
+      color: var(--text);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Привет, это мой первый веб-сервер</h1>
+    <p class="intro">
+      Меня зовут Атабек. Я учусь администрировать Linux, работать с SSH и настраивать веб-серверы на базе NGINX.
+    </p>
+
+    <h2>Интересы и навыки</h2>
+    <ul>
+      <li>Linux и командная строка</li>
+      <li>Веб-разработка и API</li>
+      <li>Силовые тренировки</li>
+    </ul>
+
+    <p class="slogan">«Шаг за шагом — от локального терминала до работающего сервиса.»</p>
+  </main>
+</body>
+</html>
